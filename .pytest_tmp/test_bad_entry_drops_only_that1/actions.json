@@ -1,1 +1,0 @@
-{"version": 1, "actions": [{"key": "ok1", "label": "能用", "mode": "message", "text": "行"}, {"key": "no_mode", "label": "没模式"}, {"key": "bad_mode", "label": "怪模式", "mode": "teleport", "text": "x"}, {"key": "no_text", "label": "光说不动", "mode": "message"}, {"key": "", "label": "没 key", "mode": "message", "text": "x"}, {"mode": "message", "text": "整条不是对象"}]}

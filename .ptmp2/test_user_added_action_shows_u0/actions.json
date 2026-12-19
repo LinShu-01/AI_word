@@ -1,1 +1,0 @@
-{"version": 1, "actions": [{"key": "gift_pick", "label": "赠送", "icon": "gift", "mode": "panel"}, {"key": "tao", "label": "论道", "icon": "book", "mode": "message", "target": "npc", "text": "今日想论道。", "mine": true}]}

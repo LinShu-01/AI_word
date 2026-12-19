@@ -1,1 +1,0 @@
-{"version": 1, "models": [{"id": "qwen-plus", "label": "千问（我改的名）", "base_url": "https://x.dev/v1", "model": "qwen-max", "context_window": 8192, "thinking_effort": "medium"}]}

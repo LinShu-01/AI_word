@@ -39,3 +39,21 @@ Thumbs.db
 ModProject_*/
 ModExportData_*/
 .workbuddy/
+
+# 测试临时目录（pytest tmp_path 落这儿：几百个用例 ≈ 上千文件、近 300MB，已误入过一次库）
+.pytest_tmp/
+.ptmp2/
+.pytest_cache/
+.screenshots/
+
+# 会话侧草稿：agent 抓图 / 探针日志 / 一次性脚本（box-agent 自己的，不是项目）
+.box-agent-scratch/
+.box-agent/
+
+# 根目录的一次性诊断 / 变异测试产物（.verify_diag*、.mutd* 是临时脚本的输出）
+.verify_diag*
+.mutd*
+.tmp_*.ps1
+
+# deploy.py 的输出回显日志（每次跑都会刷）
+deploy_log.txt

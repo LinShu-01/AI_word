@@ -1,6 +1,0 @@
-Unhandled exception. System.Text.RegularExpressions.RegexParseException: Invalid pattern '*WorldUnitData*' at offset 1. Quantifier '*' following nothing.
-   at System.Text.RegularExpressions.RegexParser.ScanRegex()
-   at System.Text.RegularExpressions.RegexParser.Parse(String pattern, RegexOptions options, CultureInfo culture)
-   at System.Text.RegularExpressions.Regex..ctor(String pattern, RegexOptions options, TimeSpan matchTimeout, CultureInfo culture)
-   at System.Text.RegularExpressions.Regex..ctor(String pattern, RegexOptions options)
-   at Program.Main(String[] argv) in E:\AI_word\scripts\dev\ceildump\Program.cs:line 22
