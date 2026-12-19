@@ -1,0 +1,167 @@
+class GMFunc
+   M Void ceshicommonsoleId(UnhollowerBaseLib.Il2CppStringArray values)
+class ModMgr/__c__DisplayClass25_0
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class ModMgr/__c__DisplayClass26_0
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class ModMgr/__c__DisplayClass27_0
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class AIBossState/__c__DisplayClass11_0
+   M Int32 get_lastUseImmortalSoleID()
+   M Void set_lastUseImmortalSoleID(Int32 )
+   P Int32 lastUseImmortalSoleID
+class AIHumanState/ActionSkillLeft/__c__DisplayClass32_0
+   M Int32 get_lastUseImmortalSoleID()
+   M Void set_lastUseImmortalSoleID(Int32 )
+   P Int32 lastUseImmortalSoleID
+class Effect2074
+   M String get_hitSoleID()
+   M Void set_hitSoleID(String )
+   P String hitSoleID
+class EffectTrigger109
+   M String get_hitSoleID()
+   M Void set_hitSoleID(String )
+   P String hitSoleID
+class ImmortalSkillInput
+   M Int32 get_lastUseImmortalSoleID()
+   M Void set_lastUseImmortalSoleID(Int32 )
+   P Int32 lastUseImmortalSoleID
+class SpecialBattle76/__c__DisplayClass26_0
+   M String get_soleId()
+   M Void set_soleId(String )
+   P String soleId
+class SkillCreateData
+   M String get_skillCreateSoleID()
+   M Void set_skillCreateSoleID(String )
+   P String skillCreateSoleID
+class UnitDataBase
+   M String get_createUnitSoleID()
+   M Void set_createUnitSoleID(String )
+   P String createUnitSoleID
+class UnitPlayerInputCtrl/__c__DisplayClass27_0
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class ItemPropsFilter
+   M Il2CppList`1<String><String> get_propSoleID()
+   M Void set_propSoleID(Il2CppList`1<String><String> )
+   P Il2CppList`1<String><String> propSoleID
+class DLCUnitData/PrefixData
+   M String get_soleId()
+   M Void set_soleId(String )
+   P String soleId
+class DLCUnitPrefixBase/PrefixData
+   M String get_soleId()
+   M Void set_soleId(String )
+   P String soleId
+class DataProps
+   M Il2CppDictionary`2<String,DataProps/PropsData><String,DataProps/PropsData> get__allProsSoleIDTab()
+   M Il2CppDictionary`2<String,DataProps/PropsData><String,DataProps/PropsData> get_allProsSoleIDTab()
+   M Void set__allProsSoleIDTab(Il2CppDictionary`2<String,DataProps/PropsData><String,DataProps/PropsData> )
+   P Il2CppDictionary`2<String,DataProps/PropsData><String,DataProps/PropsData> _allProsSoleIDTab
+   P Il2CppDictionary`2<String,DataProps/PropsData><String,DataProps/PropsData> allProsSoleIDTab
+class DataProps/PropsArtifact
+   M Int32 get_spriteSoleID()
+   M Void set_spriteSoleID(Int32 value)
+   P Int32 spriteSoleID
+class DataProps/PropsData
+   M String get_soleID()
+   M String get_soleIDHashData()
+   M Void set_soleID(String )
+   P String soleID
+   P String soleIDHashData
+class DataBuildSchool/ManorData/ManorItemData
+   M String get_eventSoleID()
+   M Void set_eventSoleID(String )
+   P String eventSoleID
+class DataMap/EventData
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class DataUnit/TaskData
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class DataUnit/ArtifactSpriteData
+   M DataUnit/ArtifactSpriteData/Sprite GetSpriteInSoleID(Int32 soleID)
+   M Void DelSpriteInSoleID(Int32 soleID)
+class DataUnit/ArtifactSpriteData/Sprite
+   M Int32 get_soleID()
+   M Void set_soleID(Int32 )
+   P Int32 soleID
+class DataUnit/ArtifactSpriteData/FirstSprite
+   M Int32 get_firstSpriteSoleID()
+   M Void set_firstSpriteSoleID(Int32 )
+   P Int32 firstSpriteSoleID
+class DataUnit/ArtifactSpriteData/__c__DisplayClass6_0
+   M Boolean _GetSpriteInSoleID_b__0(DataUnit/ArtifactSpriteData/Sprite v)
+   M Int32 get_soleID()
+   M Void set_soleID(Int32 )
+   P Int32 soleID
+class DataUnit/ArtifactSpriteData/__c__DisplayClass8_0
+   M Boolean _DelSpriteInSoleID_b__0(DataUnit/ArtifactSpriteData/Sprite v)
+   M Int32 get_soleID()
+   M Void set_soleID(Int32 )
+   P Int32 soleID
+class DataUnit/ArtifactSpriteData/__c__DisplayClass12_0
+   M Int32 get_spriteSoleId()
+   M Void set_spriteSoleId(Int32 )
+   P Int32 spriteSoleId
+class DataUnit/UnitInfoData
+   M Il2CppList`1<String><String> GetAllEquipPropsSoleID()
+class DataUnit/UnitInfoData/__c
+   M Boolean _GetAllEquipPropsSoleID_b__54_0(String v)
+class DataWorld/World
+   M Il2CppList`1<String><String> get_missingModSoleID()
+   M Void set_missingModSoleID(Il2CppList`1<String><String> )
+   P Il2CppList`1<String><String> missingModSoleID
+class DataWorld/World/LetterData
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class DataWorld/World/WeatherData
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class DataWorld/World/GodEyeData/ViewCompleteData
+   M Il2CppList`1<String><String> get_propsSoleID()
+   M Void set_propsSoleID(Il2CppList`1<String><String> )
+   P Il2CppList`1<String><String> propsSoleID
+class ModProject/ProjectData
+   M String get_soleID()
+   M Void set_soleID(String )
+   P String soleID
+class UICustomDramaBattleFlee
+   M String get_propSoleID()
+   M Void set_propSoleID(String )
+   P String propSoleID
+class UIArtifactSpriteTalentTree
+   M Int32 get_spriteSoleId()
+   M Void set_spriteSoleId(Int32 )
+   P Int32 spriteSoleId
+class UIArtifactSprite
+   M Int32 get_recordSoleID()
+   M Int32 get_selSpriteSoleId()
+   M Void set_recordSoleID(Int32 )
+   M Void set_selSpriteSoleId(Int32 )
+   P Int32 recordSoleID
+   P Int32 selSpriteSoleId
+class UIArtifactShape
+   M String get_selSoleId()
+   M Void set_selSoleId(String )
+   P String selSoleId
+class UIArtifactSpriteAddStamina
+   M Int32 get_spriteSoleId()
+   M Void set_spriteSoleId(Int32 )
+   P Int32 spriteSoleId
+class UIArtifactSpriteLifeSkillInfo
+   M Int32 get_spriteSoleID()
+   M Void set_spriteSoleID(Int32 )
+   P Int32 spriteSoleID
+…（类型太多，截到 40 个）

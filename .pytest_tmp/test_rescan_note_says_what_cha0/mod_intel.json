@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "enabled": false,
+ "count": 2,
+ "mods": [
+  {
+   "name": "自动炼丹",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": ""
+  },
+  {
+   "name": "新装的那个",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": ""
+  }
+ ],
+ "visibility": {}
+}

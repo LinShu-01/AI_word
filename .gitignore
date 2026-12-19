@@ -1,0 +1,41 @@
+# 构建产物 / 依赖
+bin/
+obj/
+dist/
+*.dll
+*.exe
+*.pdb
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 反编译 / 逆向产物：单独放，别进主库（原项目 reference/ 塞满 dump 的教训）
+reference/
+decomp_tmp/
+*.dump.cs
+*_dump.txt
+
+# 一次性脚本产物 / 调试散件（原项目根目录散落 mod_loaddata_*.bin 那类）
+*.bin
+scratch/
+tmp/
+*.tmp
+_diag_*.txt
+
+# 用户数据 / 密钥（绝不入库）
+config.local.json
+*.key
+secrets*
+.env
+
+# 编辑器 / OS
+.vs/
+.idea/
+Thumbs.db
+.DS_Store
+
+# 模组编辑器的工程与它导出的清单（44M 的 Unity 工程；pack_mod.py 只读它，不入库）
+ModProject_*/
+ModExportData_*/
+.workbuddy/

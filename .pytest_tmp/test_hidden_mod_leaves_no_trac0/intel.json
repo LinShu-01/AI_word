@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "enabled": true,
+ "count": 2,
+ "mods": [
+  {
+   "name": "甲",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "一号。"
+  },
+  {
+   "name": "乙",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "二号。"
+  }
+ ],
+ "visibility": {
+  "乙": "hidden",
+  "甲": "public"
+ }
+}

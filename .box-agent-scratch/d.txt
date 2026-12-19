@@ -1,0 +1,6 @@
+class DataUnitLog
+   M Il2CppType get_Il2CppType()
+   M Void .ctor()
+   M Void .ctor(IntPtr )
+   P Il2CppType Il2CppType
+命中 1 个类型

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "active_id": "m",
+  "models": [
+    {
+      "id": "m",
+      "label": "M",
+      "base_url": "http://x/v1",
+      "model": "m",
+      "context_window": 32768,
+      "thinking": false,
+      "thinking_effort": "medium",
+      "visible": true,
+      "custom": false,
+      "needs_key": false,
+      "thinking_budget": 0
+    }
+  ]
+}

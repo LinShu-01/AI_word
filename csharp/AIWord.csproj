@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 双手侧的唯一产物：AIWordBridge.dll，丢进游戏 Mods/ 就加载。
+       目标框架 v4.7.2 是对着游戏里 MelonLoader 0.5.4 + Unhollower 0.4.18 能吃的托管层选的
+       （本机已有 v4.7.2 参考程序集，dotnet build 不联网、不需要装包）。 -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>AIWordBridge</AssemblyName>
+    <RootNamespace>AIWord</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- 不带 PDB：DebugType 生成的是把开发机绝对路径写进 PE 的 RSDS 记录，
+         那个字符串会跟 DLL 一起发给别人。 -->
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameRoot Condition="'$(GGBH_GAME_ROOT)' != ''">$(GGBH_GAME_ROOT)</GameRoot>
+    <GameRoot Condition="'$(GameRoot)' == ''">E:\SteamLibrary\steamapps\common\鬼谷八荒</GameRoot>
+    <Managed>$(GameRoot)\MelonLoader\Managed</Managed>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="app\*.cs" />
+    <Compile Include="bridge\*.cs" />
+    <Compile Include="ui\*.cs" />
+    <Compile Include="GameAdapter\*.cs" />
+    <Compile Include="portrait\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net" />
+  </ItemGroup>
+
+  <!-- Private=false：只借类型，不把游戏自己的 DLL 复制出来 -->
+  <ItemGroup>
+    <!-- 0Harmony 由 MelonLoader 自带，游戏运行时一定在。Private=false：不把它复制进包里。 -->
+    <Reference Include="0Harmony"><HintPath>$(GameRoot)\MelonLoader\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="MelonLoader"><HintPath>$(GameRoot)\MelonLoader\MelonLoader.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2Cppmscorlib"><HintPath>$(Managed)\Il2Cppmscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppSystem"><HintPath>$(Managed)\Il2CppSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnhollowerBaseLib"><HintPath>$(Managed)\UnhollowerBaseLib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnhollowerRuntimeLib"><HintPath>$(Managed)\UnhollowerRuntimeLib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(Managed)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(Managed)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <!-- IMGUIModule 不引了：这个发行包把 GUI.* 的方法裁了，运行时一律 Method unstripping failed。
+         面板走 UnityEngine.UI（Text/Image/Button/ScrollRect/InputField）+ EventSystems。 -->
+    <Reference Include="UnityEngine.UI"><HintPath>$(Managed)\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(Managed)\UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(Managed)\UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(Managed)\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <!-- 头像快照要用 LoadImage/EncodeToPNG（agent_loop 实机同款，静态 interop 方法） -->
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(Managed)\UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <!-- 游戏业务类型：WorldUnitBase / g.world.unit 等。
+         agent_loop（同游戏同版本，MOD_Jgmg5L）硬引用这份且真机常跑，所以硬引用本身安全
+         —— 之前那次「加了引用面板就唤不起」的真因是 cache 借了别的模组的副本，与引用无关。
+         有了强类型才能用 g.world.unit.GetUnits(true) 反查 NPC（反射版的
+         FindObjectsOfTypeAll 在 Unhollower 下要求 Il2CppSystem.Type，系统 Type 传不进去）。 -->
+    <Reference Include="Assembly-CSharp"><HintPath>$(Managed)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>

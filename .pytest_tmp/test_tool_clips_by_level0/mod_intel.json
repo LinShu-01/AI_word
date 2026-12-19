@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "enabled": true,
+ "count": 3,
+ "mods": [
+  {
+   "name": "共识款",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "画得更细的网格"
+  },
+  {
+   "name": "传闻款",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "一键产出九转金丹"
+  },
+  {
+   "name": "保密款",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "其实是修改器"
+  }
+ ],
+ "visibility": {
+  "共识款": "public",
+  "保密款": "hidden"
+ }
+}

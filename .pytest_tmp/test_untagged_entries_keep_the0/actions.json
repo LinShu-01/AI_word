@@ -1,0 +1,1 @@
+{"version": 1, "actions": [{"key": "z_first", "label": "甲", "mode": "message", "text": "1"}, {"key": "a_second", "label": "乙", "mode": "message", "text": "2"}, {"key": "m_third", "label": "丙", "mode": "message", "text": "3"}]}

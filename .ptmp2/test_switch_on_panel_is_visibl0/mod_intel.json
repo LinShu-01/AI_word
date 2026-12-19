@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "enabled": true,
+ "count": 1,
+ "mods": [
+  {
+   "name": "轻功补丁",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "空中冲刺"
+  }
+ ],
+ "visibility": {}
+}

@@ -1,0 +1,117 @@
+class GMFunc/__c__DisplayClass94_1
+   M DataUnitLog/LogData/LogItemData get_logData()
+   M Void set_logData(DataUnitLog/LogData/LogItemData )
+   P DataUnitLog/LogData/LogItemData logData
+class DataUnitDie/UnitDieData
+   M DataUnitLog/LogData get_logData()
+   M Void set_logData(DataUnitLog/LogData )
+   P DataUnitLog/LogData logData
+class DataUnitLog/LogData
+   M Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> get__allLogData()
+   M Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> get__allVitalLogData()
+   M Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> get_allLogData()
+   M Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> get_allVitalLogData()
+   M Int32 get_lastUpdateLogDataMonth()
+   M Int32 get_lastUpdateVitalLogDataMonth()
+   M Void set__allLogData(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> )
+   M Void set__allVitalLogData(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> )
+   M Void set_lastUpdateLogDataMonth(Int32 )
+   M Void set_lastUpdateVitalLogDataMonth(Int32 )
+   P Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> _allLogData
+   P Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> _allVitalLogData
+   P Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> allLogData
+   P Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> allVitalLogData
+   P Int32 lastUpdateLogDataMonth
+   P Int32 lastUpdateVitalLogDataMonth
+class UIMonthLog/__c__DisplayClass6_2
+   M DataUnitLog/LogData/Data get_logData()
+   M Void set_logData(DataUnitLog/LogData/Data )
+   P DataUnitLog/LogData/Data logData
+class UINPCInfoLog/__c__DisplayClass14_1
+   M DataUnitLog/LogData/LogItemData get_logData()
+   M Void set_logData(DataUnitLog/LogData/LogItemData )
+   P DataUnitLog/LogData/LogItemData logData
+class UINPCInfoLog/__c__DisplayClass15_0
+   M Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> get_logDatas()
+   M Void set_logDatas(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> )
+   P Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> logDatas
+class UIPlayerLog/__c__DisplayClass15_1
+   M DataUnitLog/LogData/LogItemData get_logData()
+   M Void set_logData(DataUnitLog/LogData/LogItemData )
+   P DataUnitLog/LogData/LogItemData logData
+class UIPlayerLog/__c__DisplayClass16_0
+   M Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> get_logDatas()
+   M Void set_logDatas(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> )
+   P Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> logDatas
+class UIPlayerLog/__c__DisplayClass16_1
+   M DataUnitLog/LogData/LogItemData get_logData()
+   M Void set_logData(DataUnitLog/LogData/LogItemData )
+   P DataUnitLog/LogData/LogItemData logData
+class UILog/__c__DisplayClass12_0
+   M UILobbyLogDataItem get_logData()
+   M Void set_logData(UILobbyLogDataItem )
+   P UILobbyLogDataItem logData
+class UISchoolTaskLobby
+   M Void GetLogData()
+class UILobbyLogDataItem
+   M MapBuildSchoolTaskHall/AllotTaskLogData get_logData()
+   M Void set_logData(MapBuildSchoolTaskHall/AllotTaskLogData )
+   P MapBuildSchoolTaskHall/AllotTaskLogData logData
+class MapBuildTownAuction/__c__DisplayClass26_1
+   M ConfRoleLogLocalItem get_logData()
+   M Void set_logData(ConfRoleLogLocalItem )
+   P ConfRoleLogLocalItem logData
+class WorldBattleFrameLog
+   M Il2CppDictionary`2<Int32,Il2CppDictionary`2<Int32,Int32>><Int32,Il2CppDictionary`2<Int32,Int32><Int32,Int32>> get_frameLogData()
+   M Void set_frameLogData(Il2CppDictionary`2<Int32,Il2CppDictionary`2<Int32,Int32>><Int32,Il2CppDictionary`2<Int32,Int32><Int32,Int32>> )
+   P Il2CppDictionary`2<Int32,Il2CppDictionary`2<Int32,Int32>><Int32,Il2CppDictionary`2<Int32,Int32><Int32,Int32>> frameLogData
+class WorldUnitLogMgr
+   M DataUnitLog/LogData GetLogDataSync(String unitID)
+   M Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> get_allAddLogData()
+   M Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> get_allAddVitalLogData()
+   M Void AddLogData(WorldUnitBase unit, DataUnitLog/LogData/LogItemData logData)
+   M Void AddLogData(WorldUnitBase unit, String logKey, UnhollowerBaseLib.Il2CppStringArray values, UnitConditionData conditionData)
+   M Void AddVitalLogData(WorldUnitBase unit, DataUnitLog/LogData/LogItemData logData)
+   M Void AddVitalLogData(WorldUnitBase unit, String logKey, UnhollowerBaseLib.Il2CppStringArray values, UnitConditionData conditionData)
+   M Void GetLogData(String unitID, Il2CppAction`1<DataUnitLog/LogData><DataUnitLog/LogData> call)
+   M Void SaveLogData()
+   M Void set_allAddLogData(Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> )
+   M Void set_allAddVitalLogData(Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> )
+   M Void UpdateLogData()
+   M Void WriteLogData(Il2CppDictionary`2<String,WorldUnitBase><String,WorldUnitBase> allUnit, Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> allAddLogData, Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> allAddVitalLogData, Int32 month)
+   P Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> allAddLogData
+   P Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> allAddVitalLogData
+class WorldUnitLogMgr/LogData
+   M DataUnitLog/LogData/LogItemData get_logData()
+   M Void set_logData(DataUnitLog/LogData/LogItemData )
+   P DataUnitLog/LogData/LogItemData logData
+class WorldUnitLogMgr/__c__DisplayClass10_0
+   M Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> get_allAddLogData()
+   M Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> get_allAddVitalLogData()
+   M Void _SaveLogData_b__0()
+   M Void _SaveLogData_b__1()
+   M Void set_allAddLogData(Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> )
+   M Void set_allAddVitalLogData(Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> )
+   P Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> allAddLogData
+   P Il2CppDictionary`2<String,Il2CppList`1<WorldUnitLogMgr/LogData>><String,Il2CppList`1<WorldUnitLogMgr/LogData><WorldUnitLogMgr/LogData>> allAddVitalLogData
+class WorldUnitLogMgr/__c__DisplayClass10_1
+   M Void _SaveLogData_b__2()
+class WorldUnitLogMgr/__c__DisplayClass18_0
+   M DataUnitLog/LogData get_logData()
+   M Void _GetLogData_b__0()
+   M Void _GetLogData_b__1()
+   M Void set_logData(DataUnitLog/LogData )
+   P DataUnitLog/LogData logData
+class UnitConditionData
+   M DataUnitLog/LogData/Data get_logData()
+   M Void set_logData(DataUnitLog/LogData/Data )
+   P DataUnitLog/LogData/Data logData
+class UnitActionRoleToUnitBase
+   M Il2CppAction`2<UIActionCourseInfo,ConfRoleLogLocalItem><UIActionCourseInfo,ConfRoleLogLocalItem> get_onAddLogDataFrontCall()
+   M Void set_onAddLogDataFrontCall(Il2CppAction`2<UIActionCourseInfo,ConfRoleLogLocalItem><UIActionCourseInfo,ConfRoleLogLocalItem> )
+   P Il2CppAction`2<UIActionCourseInfo,ConfRoleLogLocalItem><UIActionCourseInfo,ConfRoleLogLocalItem> onAddLogDataFrontCall
+class UnitActionSchoolSetPostType
+   M Boolean get_isAddVitalLogData()
+   M Void set_isAddVitalLogData(Boolean )
+   P Boolean isAddVitalLogData
+命中 22 个类型

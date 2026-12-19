@@ -1,0 +1,1 @@
+{"version": 1, "actions": [{"key": "b", "label": "B", "mode": "message", "text": "b", "group": "同行", "order": 10}, {"key": "a", "label": "A", "mode": "message", "text": "a", "group": "互动", "order": 20}, {"key": "c", "label": "C", "mode": "message", "text": "c", "group": "互动", "order": 10}]}

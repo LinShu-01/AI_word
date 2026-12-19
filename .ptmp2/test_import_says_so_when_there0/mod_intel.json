@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "enabled": true,
+ "count": 1,
+ "mods": [
+  {
+   "name": "甲",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": ""
+  }
+ ],
+ "visibility": {}
+}

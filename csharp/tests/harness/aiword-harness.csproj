@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 控制台链路验证器：不进游戏，不引用 UnityEngine。
+       与 AIWord.csproj 共用同一批 bridge 源文件 —— 测的就是要发出去的那份代码，不是副本。 -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>aiword-harness</AssemblyName>
+    <RootNamespace>AIWord</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="..\..\app\Json.cs" />
+    <Compile Include="..\..\app\LauncherCore.cs" />
+    <Compile Include="..\..\app\BrainLocatorCore.cs" />
+    <Compile Include="..\..\bridge\WsTransport.cs" />
+    <Compile Include="..\..\bridge\Protocol.cs" />
+    <Compile Include="..\..\bridge\Block.cs" />
+    <Compile Include="..\..\bridge\BrainLink.cs" />
+    <Compile Include="..\..\GameAdapter\EndDecision.cs" />
+    <Compile Include="..\..\GameAdapter\ChoiceBuffer.cs" />
+  </ItemGroup>
+
+</Project>

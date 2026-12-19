@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <AssemblyName>ceildump</AssemblyName>
+    <!-- 游戏根目录：优先读环境变量，缺省用本机这台的位置（环境相关的东西不进主库） -->
+    <GameRoot>$(GGBH_GAME_ROOT)</GameRoot>
+    <GameRoot Condition="'$(GameRoot)' == ''">E:\SteamLibrary\steamapps\common\鬼谷八荒</GameRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Mono.Cecil">
+      <HintPath>$(GameRoot)\MelonLoader\Mono.Cecil.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

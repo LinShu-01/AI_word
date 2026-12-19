@@ -1,0 +1,56 @@
+class UINPCInfoLog
+   M Boolean IsHeresyLog(Il2CppList`1<DataUnitLog/LogData/Data><DataUnitLog/LogData/Data> logs)
+   M Boolean IsSkipLog(DataUnitLog/LogData/LogItemData logData)
+   M CallQueue get_cqCreateItem()
+   M DataUnitLog/LogData get_log()
+   M Il2CppList`1<DataStruct`2<Int32,Il2CppList`1<Int32>>><DataStruct`2<Int32,Il2CppList`1<Int32>><Int32,Il2CppList`1<Int32><Int32>>> get_allTime()
+   M Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> GetLogWithMe(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> logs)
+   M Il2CppType get_Il2CppType()
+   M Int32 get_curMonthIndex()
+   M Int32 get_curType()
+   M Int32 get_curYearIndex()
+   M Int32 get_lastIntim()
+   M String GetLogIcon(Il2CppList`1<DataUnitLog/LogData/Data><DataUnitLog/LogData/Data> logs)
+   M String GetLogText(WorldUnitBase unit, Il2CppList`1<DataUnitLog/LogData/Data><DataUnitLog/LogData/Data> logs)
+   M String GetSubLogText(DataUnitLog/LogData/LogItemData logData)
+   M String TextDelLineFeed(String logStr)
+   M Void _Init_b__8_0()
+   M Void _Init_b__8_1()
+   M Void _Init_b__8_2()
+   M Void _Init_b__8_3()
+   M Void _Init_b__8_4(Boolean b)
+   M Void _UpdateUI_b__10_0(DataUnitLog/LogData log)
+   M Void _UpdateUI_b__10_1(Boolean v)
+   M Void _UpdateUI_b__10_2(Boolean v)
+   M Void _UpdateVitalLog_b__15_0()
+   M Void _UpdateVitalLog_b__15_2()
+   M Void _UpdateVitalLog_b__15_3()
+   M Void .ctor()
+   M Void .ctor(IntPtr )
+   M Void Destroy()
+   M Void Init(UnityEngine.Transform transform)
+   M Void OffsetTime(Int32 offsetYearIndex, Int32 offsetMonthIndex)
+   M Void set_allTime(Il2CppList`1<DataStruct`2<Int32,Il2CppList`1<Int32>>><DataStruct`2<Int32,Il2CppList`1<Int32>><Int32,Il2CppList`1<Int32><Int32>>> )
+   M Void set_cqCreateItem(CallQueue )
+   M Void set_curMonthIndex(Int32 )
+   M Void set_curType(Int32 )
+   M Void set_curYearIndex(Int32 )
+   M Void set_lastIntim(Int32 )
+   M Void set_log(DataUnitLog/LogData )
+   M Void set_updateUnit(WorldUnitBase )
+   M Void UpdateLog(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> logs)
+   M Void UpdateLogUI(Int32 type)
+   M Void UpdateTime(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> logs)
+   M Void UpdateUI()
+   M Void UpdateVitalLog(Il2CppList`1<DataUnitLog/LogData/LogItemData><DataUnitLog/LogData/LogItemData> logs)
+   M WorldUnitBase get_updateUnit()
+   P CallQueue cqCreateItem
+   P DataUnitLog/LogData log
+   P Il2CppList`1<DataStruct`2<Int32,Il2CppList`1<Int32>>><DataStruct`2<Int32,Il2CppList`1<Int32>><Int32,Il2CppList`1<Int32><Int32>>> allTime
+   P Il2CppType Il2CppType
+   P Int32 curMonthIndex
+   P Int32 curType
+   P Int32 curYearIndex
+   P Int32 lastIntim
+   P WorldUnitBase updateUnit
+命中 1 个类型

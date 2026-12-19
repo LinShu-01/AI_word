@@ -1,0 +1,1 @@
+{"version": 1, "actions": [{"key": "dual", "label": "双修", "mode": "message", "text": "双修", "enabled": false}, {"key": "team", "label": "组队", "mode": "message", "text": "组队"}]}

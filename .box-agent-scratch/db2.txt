@@ -1,0 +1,5 @@
+class DataBase
+class DataBase`1
+class DataBase`1/__c__DisplayClass1_0
+class DataBase`1/__c__DisplayClass1_1
+命中 4 个类型

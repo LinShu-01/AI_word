@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {
+      "name": "亲人",
+      "builtin": true,
+      "created_at": 1797240449,
+      "members": [
+        {
+          "npc_id": "甲",
+          "source": "manual",
+          "added_at": 1797240449
+        }
+      ],
+      "removed": []
+    }
+  ]
+}

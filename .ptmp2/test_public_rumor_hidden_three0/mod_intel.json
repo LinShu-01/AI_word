@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "enabled": true,
+ "count": 3,
+ "mods": [
+  {
+   "name": "共识款",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "能把地图网格画得更细"
+  },
+  {
+   "name": "传闻款",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "据说能自动炼丹"
+  },
+  {
+   "name": "保密款",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": "其实是个修改器"
+  }
+ ],
+ "visibility": {
+  "共识款": "public",
+  "保密款": "hidden"
+ }
+}

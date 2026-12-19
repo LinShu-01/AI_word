@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "enabled": false,
+ "count": 1,
+ "mods": [
+  {
+   "name": "自动炼丹",
+   "kind": "melon",
+   "author": "",
+   "version": "",
+   "desc": ""
+  }
+ ],
+ "visibility": {}
+}
